@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hand Tracker</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Hand Tracker</h1>
+      <p id="status">Loading model…</p>
+      <div id="stage">
+        <video id="video" autoplay playsinline muted></video>
+        <canvas id="video-canvas"></canvas>
+        <canvas id="frozen-canvas"></canvas>
+        <canvas id="trail-canvas"></canvas>
+      </div>
+      <p class="hint">Hold a hand up to the camera. Each fingertip leaves a fading colored trail.</p>
+      <p class="hint">Press <kbd>1</kbd>–<kbd>5</kbd> to toggle each finger. Press <kbd>Space</kbd> to freeze/unfreeze the trail. Press <kbd>C</kbd> to clear.</p>
+      <p id="toggles" class="hint"></p>
+      <p id="freeze-state" class="hint"></p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
